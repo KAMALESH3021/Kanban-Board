@@ -67,7 +67,7 @@ function Login({ onLoginSuccess, switchToSignup }) {
 
       <p className="login-switch">
         Don’t have an account?{' '}
-        <button onClick={switchToSignup}>Sign Up</button>
+        <button className={switchSignup} onClick={switchToSignup}>Sign Up</button>
       </p>
     </div>
   );
